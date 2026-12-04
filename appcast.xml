@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>MenuSprite</title>
+    <link>https://menusprite.prerakgada.in/</link>
+    <description>MenuSprite updates</description>
+    <language>en</language>
+    <item>
+      <title>MenuSprite 0.6.3 — Preview 1</title>
+      <pubDate>Fri, 04 Dec 2026 10:26:08 GMT</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/menusprite-releases/releases/tag/v0.6.3-preview.1</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<p>MenuSprite 0.6.3 Preview 1 for Apple Silicon Macs running macOS 26+.</p>
+<h3>What changed</h3>
+<ul><li><strong>Automatic in-app updates (Sparkle 2.10).</strong> MenuSprite now checks for new preview builds automatically, downloads signed updates quietly in the background, and installs them cleanly on restart. An accent badge on the menu-bar icon, banners in the Hub and MenuSprite window, an <strong>Updates</strong> card in Hub → Tools, and <strong>Check for Updates…</strong> in the MenuSprite app menu let you review or apply updates any time. Updates are verified with EdDSA signatures before extraction and hand off the power helper cleanly before relaunching.</li><li><strong>Pop-up &amp; board dismissal and UI/UX polish.</strong> Every board and pop-up (both right-side and left-strip items) now dismisses reliably on outside clicks, app switches, Escape, or <code>⌘W</code>, with visible close buttons (<code>×</code>) across boards and Dynamic Island panels. Fixed screenshot-mode false triggers, snapped no-helper charge limits cleanly to 80–100% (5% steps), handled fanless Macs cleanly, and polished Sprite Studio, Readings Library, Gallery, Permissions, Feedback, and Dynamic Island controls.</li><li><strong>Keep Awake reliability, persistence, and closed-lid dimming.</strong> Keep Awake now remembers active sessions and automation rules across app restarts and reboots, pauses across sleep instead of cancelling, allows closed-lid keep-awake on battery (with a 5% helper safety stop), can dim the built-in display to zero while closed-lid mode is active, and detects external <code>pmset disablesleep 1</code> locks with an explicit <strong>Restore normal sleep</strong> recovery action.</li><li><strong>Antigravity usage tracking.</strong> Added read-only 5-hour and weekly Antigravity usage readings (<code>ai.antigravity.*</code>), menu-bar templates, provider mark, and a dedicated section on the AI Accounts board alongside Claude and Codex. Also improved Claude plan detection and instant menu-bar sync after AI usage refreshes.</li><li><strong>Left strip on every display.</strong> Each display with a menu bar now shows its own left strip, measured against that display's front app, and clicking an item on a secondary display brings its board right there.</li></ul>]]></description>
+      <enclosure url="https://github.com/PrerakGada/menusprite-releases/releases/download/v0.6.3-preview.1/MenuSprite-0.6.3-preview.1-arm64.zip" length="14257603" type="application/octet-stream" sparkle:edSignature="4342SkJstczfZT7txAKR78YRg85cEckd7g44Fz1ihtHwI4HruWvFR1xycmLdZJPGeUPjnzFszbsK1K2cuDLhCg=="/>
+    </item>
+  </channel>
+</rss>
